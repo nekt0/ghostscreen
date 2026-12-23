@@ -113,7 +113,7 @@ This runs the [test suite](test_ghostscreen.py) offscreen, without opening your 
 
 ## Credits
 
-Built by [**Nekt0**](https://x.com/Nekt_0) with [OpenCV](https://opencv.org/) and [Qt for Python](https://doc.qt.io/qtforpython-6/). The bundled [YuNet weights](https://github.com/opencv/opencv_zoo/blob/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx) are distributed under [Shiqi Yu’s MIT license](YUNET-LICENSE.txt).
+Built by [**Nekt0**](https://x.com/Nekt_0) with [OpenCV](https://opencv.org/) and [Qt for Python](https://doc.qt.io/qtforpython-6/). The bundled [YuNet weights](https://github.com/opencv/opencv_zoo/blob/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx) are distributed under [Shiqi Yu’s MIT license](models/yunet/LICENSE.txt).
 
 <p align="center">
   <a href="https://github.com/nekt0/ghostscreen/stargazers">★ Star GhostScreen</a> &nbsp; · &nbsp;

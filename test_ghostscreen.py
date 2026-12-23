@@ -57,7 +57,7 @@ class Logic(unittest.TestCase):
         self.assertEqual(Detector().count(np.zeros((480, 640, 3), dtype=np.uint8)), 0)
 
     def test_model_matches_opencv_zoo(self):
-        model = Path(__file__).with_name("yunet.onnx").read_bytes()
+        model = (Path(__file__).parent / "models" / "yunet" / "yunet.onnx").read_bytes()
         self.assertEqual(sha256(model).hexdigest(),
                          "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4")
 

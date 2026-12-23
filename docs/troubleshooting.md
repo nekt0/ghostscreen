@@ -8,7 +8,7 @@ Read the message on the dashboard before starting again. A camera error during m
 
 ## The launcher closes or setup fails
 
-1. Extract the whole ZIP into a folder you can write to. Keep `yunet.onnx`, `requirements.txt` and the Python files next to `Start.cmd`.
+1. Extract the whole ZIP into a folder you can write to. Keep the `models` folder, `requirements.txt` and the Python files next to `Start.cmd`. Check that `models/yunet/yunet.onnx` is present.
 2. Install [64-bit Python for Windows](https://www.python.org/downloads/windows/) version 3.11, 3.12 or 3.13. Open PowerShell in the extracted folder and run the checks below.
 3. The first run needs a connection to PyPI. If installation was interrupted, reconnect and run the checks again.
 

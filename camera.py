@@ -9,7 +9,7 @@ from PySide6.QtCore import QObject, Signal
 
 class Detector:
     def __init__(self, threshold=0.72):
-        model = Path(__file__).with_name("yunet.onnx")
+        model = Path(__file__).parent / "models" / "yunet" / "yunet.onnx"
         self.net = cv2.FaceDetectorYN.create(str(model), "", (640, 480), threshold, 0.3, 500)
 
     def count(self, frame):
