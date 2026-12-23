@@ -35,4 +35,6 @@ The cover is a visual aid. Anyone who can use the mouse can dismiss it. Lock Win
 
 ## Check a change
 
-Run `.\Start.cmd --check` from the repository root. The [tests](../test_ghostscreen.py) use controlled counts and timestamps to exercise the guard, an offscreen Qt session for the UI and a blank image to check the detector. The camera stays off.
+Run `.\Start.cmd --check` from the repository root. The [tests](../test_ghostscreen.py) use timed counts for the guard, offscreen Qt windows for the UI and a blank image plus two test photos for detection. The camera stays off.
+
+Run `.\Start.cmd --samples` to reproduce the [photo results](../README.md#try-the-detector). The [runner](../samples.py) uses each preset on the two JPEG files, then feeds each pair of counts to separate manual and automatic guards. The numbers over the boxes in the [video](videos.md#a-second-face) are detector confidence scores for those boxes. They do not measure accuracy across cameras or identify anyone.

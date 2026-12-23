@@ -6,9 +6,11 @@ from time import monotonic
 import cv2
 from PySide6.QtCore import QObject, Signal
 
+MODES = (("Balanced", 0.72), ("Sensitive", 0.60), ("Strict", 0.85))
+
 
 class Detector:
-    def __init__(self, threshold=0.72):
+    def __init__(self, threshold=MODES[0][1]):
         model = Path(__file__).parent / "models" / "yunet" / "yunet.onnx"
         self.net = cv2.FaceDetectorYN.create(str(model), "", (640, 480), threshold, 0.3, 500)
 

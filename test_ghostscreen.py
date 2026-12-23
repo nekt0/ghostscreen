@@ -3,6 +3,8 @@ import os
 os.environ["QT_QPA_PLATFORM"] = "offscreen"
 
 import unittest
+from tempfile import TemporaryDirectory
+import samples
 from hashlib import sha256
 from pathlib import Path
 from time import monotonic
@@ -20,6 +22,25 @@ from ghostscreen import Dashboard
 
 
 class Logic(unittest.TestCase):
+    def test_samples_without_capture(self):
+        with patch("cv2.VideoCapture", side_effect=AssertionError("unexpected camera use")):
+            rows = list(samples.run())
+        self.assertEqual([row[0:2] for row in rows],
+                         [("Balanced", 0.72), ("Sensitive", 0.60), ("Strict", 0.85)])
+        for mode, _, solo, pair, states in rows:
+            with self.subTest(mode=mode):
+                self.assertEqual((solo, pair), (1, 2))
+                self.assertEqual(states, [(False, True, True), (False, True, False)])
+
+    def test_unreadable_sample(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "solo.jpg"
+            path.write_bytes(b"invalid jpeg")
+            with self.assertRaisesRegex(ValueError, "solo.jpg"):
+                samples.load_frame(path)
+            with self.assertRaises(FileNotFoundError):
+                samples.load_frame(path.parent / "missing.jpg")
+
     def test_manual(self):
         g = Guard(False, 0)
         for count in (0, 1, 1):

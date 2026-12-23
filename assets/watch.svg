@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 173 48" width="173" height="48" role="img" aria-label="Watch tour">
+  <title>Watch tour</title>
+  <rect x="1" y="1" width="171" height="46" rx="9" fill="#272247" stroke="#8779d3"/>
+  <circle cx="27" cy="24" r="10" stroke="#d3caff" fill="none" stroke-width="1.9"/>
+  <path d="M24 19l8 5-8 5z" fill="#d3caff"/>
+  <text x="102" y="30" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#f5f2ff">Watch tour</text>
+</svg>

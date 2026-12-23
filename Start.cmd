@@ -19,9 +19,13 @@ copy /Y requirements.txt ".venv\installed-requirements.txt" >nul
 if errorlevel 1 goto setup_error
 :run
 if /i "%~1"=="--check" goto check
+if /i "%~1"=="--samples" goto samples
 ".venv\Scripts\python.exe" -B ghostscreen.py
 if errorlevel 1 goto setup_error
 exit /b 0
+:samples
+".venv\Scripts\python.exe" -B samples.py
+exit /b %errorlevel%
 :check
 set "QT_QPA_PLATFORM=offscreen"
 ".venv\Scripts\python.exe" -B -m unittest -v
@@ -29,5 +33,6 @@ exit /b %errorlevel%
 :setup_error
 echo Use 64-bit Python 3.11, 3.12 or 3.13. See the README for setup help.
 if /i "%~1"=="--check" exit /b 1
+if /i "%~1"=="--samples" exit /b 1
 pause
 exit /b 1

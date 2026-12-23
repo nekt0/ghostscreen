@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="392" viewBox="0 0 1200 392" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" role="img" aria-labelledby="title desc">
+  <title id="title">Three views from the same webcam</title>
+  <desc id="desc">Top-down view. The second face can only trigger the cover if both people are visible to the camera. A person directly behind you or off to the side may go unseen.</desc>
+  <defs><linearGradient id="light" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#28345a"/><stop offset="1" stop-color="#32706e"/></linearGradient></defs>
+  <rect width="1200" height="392" rx="17" fill="#090d19"/>
+  <g transform="translate(14 13)">
+    <rect width="380" height="366" rx="14" fill="#131a31" stroke="#354269"/>
+    <text x="18" y="35" font-family="Consolas,monospace" font-size="17" fill="#83fbc2" letter-spacing="1.7">01</text>
+    <text x="190" y="44" font-size="25" font-weight="bold" fill="#f8f8ff">Both in view</text>
+    <path d="M190 284 50 79Q190 43 330 79Z" fill="url(#light)"/>
+    <path d="M50 79 190 284 330 79" stroke="#798bb5" stroke-width="1.8" stroke-dasharray="5 6" fill="none"/>
+
+    <path d="M190 284 267 126" stroke="#83fbc2" stroke-width="1.8" opacity=".8" stroke-dasharray="5 5"/>
+    <g transform="translate(267 126)" fill="#83fbc2">
+        <circle r="28" fill="#11162a" stroke="#83fbc2" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <g transform="translate(190 190)" fill="#beafff">
+        <circle r="28" fill="#11162a" stroke="#beafff" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <rect x="68" y="281" width="244" height="7" rx="3" fill="#455883"/>
+    <rect x="163" y="269" width="54" height="25" rx="9" fill="#0d1221" stroke="#7491bd" stroke-width="2"/>
+    <circle cx="190" cy="281" r="7" fill="#586799"/><circle cx="190" cy="281" r="4" fill="#0b1422"/>
+    <circle cx="207" cy="280" r="2.6" fill="#73fac2"/>
+    <text x="190" y="335" font-size="20" font-weight="bold" fill="#83fbc2">Two visible faces</text>
+  </g>
+  <g transform="translate(410 13)">
+    <rect width="380" height="366" rx="14" fill="#131a31" stroke="#354269"/>
+    <text x="18" y="35" font-family="Consolas,monospace" font-size="17" fill="#ffb48e" letter-spacing="1.7">02</text>
+    <text x="190" y="44" font-size="25" font-weight="bold" fill="#f8f8ff">Behind you</text>
+    <path d="M190 284 50 79Q190 43 330 79Z" fill="url(#light)"/>
+    <path d="M50 79 190 284 330 79" stroke="#798bb5" stroke-width="1.8" stroke-dasharray="5 6" fill="none"/>
+    <path d="M190 284 117 68Q190 54 263 68Z" fill="#111529" stroke="#323958"/>
+    <path d="M190 284 190 110" stroke="#ffb48e" stroke-width="1.8" opacity=".8" stroke-dasharray="5 5"/>
+    <g transform="translate(190 110)" fill="#ffb48e">
+        <circle r="28" fill="#11162a" stroke="#ffb48e" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <g transform="translate(190 190)" fill="#beafff">
+        <circle r="28" fill="#11162a" stroke="#beafff" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <rect x="68" y="281" width="244" height="7" rx="3" fill="#455883"/>
+    <rect x="163" y="269" width="54" height="25" rx="9" fill="#0d1221" stroke="#7491bd" stroke-width="2"/>
+    <circle cx="190" cy="281" r="7" fill="#586799"/><circle cx="190" cy="281" r="4" fill="#0b1422"/>
+    <circle cx="207" cy="280" r="2.6" fill="#73fac2"/>
+    <text x="190" y="335" font-size="20" font-weight="bold" fill="#ffb48e">One face can hide the other</text>
+  </g>
+  <g transform="translate(806 13)">
+    <rect width="380" height="366" rx="14" fill="#131a31" stroke="#354269"/>
+    <text x="18" y="35" font-family="Consolas,monospace" font-size="17" fill="#ffb48e" letter-spacing="1.7">03</text>
+    <text x="190" y="44" font-size="25" font-weight="bold" fill="#f8f8ff">Outside the frame</text>
+    <path d="M190 284 50 79Q190 43 330 79Z" fill="url(#light)"/>
+    <path d="M50 79 190 284 330 79" stroke="#798bb5" stroke-width="1.8" stroke-dasharray="5 6" fill="none"/>
+
+    <path d="M190 284 329 197" stroke="#ffb48e" stroke-width="1.8" opacity=".8" stroke-dasharray="5 5"/>
+    <g transform="translate(329 197)" fill="#ffb48e">
+        <circle r="28" fill="#11162a" stroke="#ffb48e" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <g transform="translate(190 190)" fill="#beafff">
+        <circle r="28" fill="#11162a" stroke="#beafff" stroke-width="2.3"/>
+        <circle r="8" cy="-7"/>
+        <path d="M-15 14a15 13 0 0 1 30 0z"/>
+      </g>
+    <rect x="68" y="281" width="244" height="7" rx="3" fill="#455883"/>
+    <rect x="163" y="269" width="54" height="25" rx="9" fill="#0d1221" stroke="#7491bd" stroke-width="2"/>
+    <circle cx="190" cy="281" r="7" fill="#586799"/><circle cx="190" cy="281" r="4" fill="#0b1422"/>
+    <circle cx="207" cy="280" r="2.6" fill="#73fac2"/>
+    <text x="190" y="335" font-size="20" font-weight="bold" fill="#ffb48e">Someone can see past the lens</text>
+  </g>
+</svg>

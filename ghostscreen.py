@@ -8,7 +8,7 @@ from PySide6.QtCore import Qt, QTimer, QRect
 from PySide6.QtGui import QColor, QIcon, QPainter, QPixmap, QPen
 from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QLabel, QComboBox,
                                QCheckBox, QPushButton, QVBoxLayout, QHBoxLayout, QFrame)
-from camera import Camera
+from camera import Camera, MODES
 from guard import Guard
 
 MINT = "#85f5c1"
@@ -145,7 +145,7 @@ class Dashboard(QMainWindow):
         self.cam = QComboBox()
         self.cam.addItems(["Default (0)", "Camera 1", "Camera 2", "Camera 3"])
         self.mode = QComboBox()
-        self.mode.addItems(["Balanced", "Sensitive", "Strict"])
+        self.mode.addItems([name for name, _ in MODES])
         for name, combo in (("CAMERA", self.cam), ("DETECTION", self.mode)):
             box = QVBoxLayout()
             box.setSpacing(7)
@@ -219,7 +219,7 @@ class Dashboard(QMainWindow):
         self.status.setText("Starting camera")
         self.detail.setText("Allow camera access if Windows asks.")
         self.deadline = monotonic() + 12
-        self.worker = Camera(self.cam.currentIndex(), (0.72, 0.60, 0.85)[self.mode.currentIndex()])
+        self.worker = Camera(self.cam.currentIndex(), MODES[self.mode.currentIndex()][1])
         self.worker.result.connect(self.observed, Qt.QueuedConnection)
         self.worker.error.connect(self.error, Qt.QueuedConnection)
         self.worker.thread.start()
